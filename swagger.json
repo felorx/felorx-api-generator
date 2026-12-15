@@ -39745,9 +39745,10 @@
       "AppPriceNaming": {
         "enum": [
           "Free",
-          "Premium",
           "Pro",
-          "Enterprise"
+          "Max",
+          "Ultra",
+          "Business"
         ],
         "type": "string"
       },
